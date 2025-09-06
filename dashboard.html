@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - FlexiDays</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="dashboard.html" class="brand">FlexiDays</a>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mes_conges.html">Mes congés</a>
+        <a href="demande_conge.html">Demande de congé</a>
+        <a href="gestion_conge.html">Administration</a>
+      </nav>
+      <a href="demande_conge.html" class="cta">Nouvelle demande</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero fade-in">
+      <div class="container">
+        <h1>Dashboard</h1>
+        <p>Bienvenue sur votre espace de gestion des congés</p>
+      </div>
+    </section>
+
+    <section class="kpis slide-up">
+      <div class="container">
+        <div class="kpi-grid">
+          <div class="card kpi-card">
+            <h3>Solde restant</h3>
+            <div class="kpi-value">14 jours</div>
+            <p>Congés annuels</p>
+          </div>
+          <div class="card kpi-card">
+            <h3>En attente</h3>
+            <div class="kpi-value">2 demandes</div>
+            <p>À valider</p>
+          </div>
+          <div class="card kpi-card">
+            <h3>Approuvés</h3>
+            <div class="kpi-value">6 ce trimestre</div>
+            <p>Congés pris</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="recent-requests slide-up">
+      <div class="container">
+        <h2>Demandes récentes</h2>
+        <div class="requests-grid">
+          <div class="card request-card">
+            <h4>Congés annuels</h4>
+            <p>Du 15/03/2025 au 19/03/2025</p>
+            <span class="status pending">En attente</span>
+          </div>
+          <div class="card request-card">
+            <h4>Congés annuels</h4>
+            <p>Du 02/02/2025 au 09/02/2025</p>
+            <span class="status approved">Approuvée</span>
+          </div>
+          <div class="card request-card">
+            <h4>Congé exceptionnel</h4>
+            <p>Le 28/01/2025</p>
+            <span class="status approved">Approuvée</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="announcements slide-up">
+      <div class="container">
+        <h2>Notifications importantes</h2>
+        <div class="carousel">
+          <div class="card announcement-card urgent">
+            <h4>🚨 Fermeture exceptionnelle - 15 mars</h4>
+            <p>Les bureaux seront fermés toute la journée pour maintenance des systèmes informatiques. Télétravail recommandé.</p>
+          </div>
+          <div class="card announcement-card hr">
+            <h4>📢 Nouvelle convention collective</h4>
+            <p>La nouvelle convention collective entre en vigueur le 1er avril. Consultez les nouvelles modalités de congés sur l'intranet RH.</p>
+          </div>
+          <div class="card announcement-card event">
+            <h4>🎉 Événement interne - Team Building</h4>
+            <p>Journée team building prévue le 22 mars au Parc de Vincennes. Inscription obligatoire avant le 18 mars.</p>
+          </div>
+          <div class="card announcement-card urgent">
+            <h4>⚠️ Mise à jour système congés</h4>
+            <p>Maintenance programmée du système FlexiDays le dimanche 10 mars de 2h à 6h. Service indisponible pendant cette période.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-actions slide-up">
+      <div class="container">
+        <h2>Accès rapide</h2>
+        <div class="actions-grid">
+          <a href="mes_conges.html" class="action-card">
+            <h4>Mes congés</h4>
+            <p>Consulter l'historique de vos demandes</p>
+          </a>
+          <a href="demande_conge.html" class="action-card">
+            <h4>Nouvelle demande</h4>
+            <p>Faire une demande de congé</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Contact RH</h4>
+        <ul>
+          <li>flexidays@gmail.com</li>
+          <li>05 14 82 55 61</li>
+          <li>Service RH - Ext 500</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Adresse</h4>
+        <ul>
+          <li>555 Avenue anoual</li>
+          <li>20000 casablanca</li>
+          <li>maroc</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#">Politique de congés</a></li>
+          <li><a href="#">Guide utilisateur</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 FlexiDays. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>

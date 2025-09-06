@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion des congés - FlexiDays</title>
+  <link rel="stylesheet" href="gestion_conge.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="dashboard.html" class="brand">FlexiDays</a>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mes_conges.html">Mes congés</a>
+        <a href="demande_conge.html">Demande de congé</a>
+        <a href="gestion_conge.html">Administration</a>
+      </nav>
+      <a href="demande_conge.html" class="cta">Nouvelle demande</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero fade-in">
+      <div class="container">
+        <h1>Gestion des congés</h1>
+        <p>Administration et validation des demandes</p>
+      </div>
+    </section>
+
+    <section class="filters slide-up">
+      <div class="container">
+        <div class="filter-links">
+          <a href="#" class="filter-link active">Toutes les demandes</a>
+          <a href="#" class="filter-link">En attente</a>
+          <a href="#" class="filter-link">Approuvées</a>
+          <a href="#" class="filter-link">Refusées</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="requests-table slide-up">
+      <div class="container">
+        <div class="table-container">
+          <table class="requests-table-desktop">
+            <thead>
+              <tr>
+                <th>Employé</th>
+                <th>Type</th>
+                <th>Du</th>
+                <th>Au</th>
+                <th>Jours</th>
+                <th>Statut</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                
+                <td> Salma Elmohami</td>
+                <td>Congés annuels</td>
+                <td>15/03/2025</td>
+                <td>19/03/2025</td>
+                <td>5</td>
+                <td><span class="status pending">En attente</span></td>
+                <td>
+                  <div class="action-buttons">
+                    <button class="btn-approve">Approuver</button>
+                    <button class="btn-reject">Refuser</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>chaimae lghani</td>
+                <td>Congé maladie</td>
+                <td>10/03/2025</td>
+                <td>12/03/2025</td>
+                <td>3</td>
+                <td><span class="status pending">En attente</span></td>
+                <td>
+                  <div class="action-buttons">
+                    <button class="btn-approve">Approuver</button>
+                    <button class="btn-reject">Refuser</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Sophie Bernard</td>
+                <td>Congés annuels</td>
+                <td>02/02/2025</td>
+                <td>09/02/2025</td>
+                <td>6</td>
+                <td><span class="status approved">Approuvée</span></td>
+                <td>
+                  <div class="action-buttons">
+                    <button class="btn-approve" disabled>Approuver</button>
+                    <button class="btn-reject" disabled>Refuser</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Pierre Durand</td>
+                <td>Congé exceptionnel</td>
+                <td>28/01/2025</td>
+                <td>28/01/2025</td>
+                <td>1</td>
+                <td><span class="status approved">Approuvée</span></td>
+                <td>
+                  <div class="action-buttons">
+                    <button class="btn-approve" disabled>Approuver</button>
+                    <button class="btn-reject" disabled>Refuser</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Anne Moreau</td>
+                <td>Congés annuels</td>
+                <td>20/12/2024</td>
+                <td>03/01/2025</td>
+                <td>10</td>
+                <td><span class="status refused">Refusée</span></td>
+                <td>
+                  <div class="action-buttons">
+                    <button class="btn-approve" disabled>Approuver</button>
+                    <button class="btn-reject" disabled>Refuser</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>Luc Petit</td>
+                <td>Congé sans solde</td>
+                <td>25/03/2025</td>
+                <td>29/03/2025</td>
+                <td>5</td>
+                <td><span class="status pending">En attente</span></td>
+                <td>
+                  <div class="action-buttons">
+                    <button class="btn-approve">Approuver</button>
+                    <button class="btn-reject">Refuser</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+           <!-- Mobile cards version  -->
+          <div class="requests-cards-mobile">
+            <div class="request-card">
+              <div class="card-pic">
+               <img src="assets/salmaimg2.jpg" alt="test">
+              </div>
+              <div class="card-header">
+                <h4>Salma Elmohami</h4>
+                <span class="status pending">En attente</span>
+              </div>
+              <div class="card-details">
+                <p><strong>Type:</strong> Congés annuels</p>
+                <p><strong>Période:</strong> 15/03/2025 - 19/03/2025</p>
+                <p><strong>Durée:</strong> 5 jours</p>
+              </div>
+              <div class="card-actions">
+                <button class="btn-approve">Approuver</button>
+                <button class="btn-reject">Refuser</button>
+              </div>
+            </div>
+
+            <div class="request-card">
+               <div class="card-pic">
+               <img src="assets/salmaimg2.jpg" alt="test">
+              </div>
+              <div class="card-header">
+                <h4>chaimae lghani</h4>
+                <span class="status pending">En attente</span>
+              </div>
+              <div class="card-details">
+                <p><strong>Type:</strong> Congé maladie</p>
+                <p><strong>Période:</strong> 10/03/2025 - 12/03/2025</p>
+                <p><strong>Durée:</strong> 3 jours</p>
+              </div>
+              <div class="card-actions">
+                <button class="btn-approve">Approuver</button>
+                <button class="btn-reject">Refuser</button>
+              </div>
+            </div>
+
+            <div class="request-card">
+               <div class="card-pic">
+               <img src="assets/salmaimg2.jpg" alt="test">
+              </div>
+              <div class="card-header">
+                <h4>latifa hemo</h4>
+                <span class="status approved">Approuvée</span>
+              </div>
+              <div class="card-details">
+                <p><strong>Type:</strong> Congés annuels</p>
+                <p><strong>Période:</strong> 02/02/2025 - 09/02/2025</p>
+                <p><strong>Durée:</strong> 6 jours</p>
+              </div>
+              <div class="card-actions">
+                <button class="btn-approve" disabled>Approuver</button>
+                <button class="btn-reject" disabled>Refuser</button>
+              </div>
+            </div>
+
+            <div class="request-card">
+              <div class="card-header">
+                <h4>Rania elbadaoui</h4>
+                <span class="status approved">Approuvée</span>
+              </div>
+              <div class="card-details">
+                <p><strong>Type:</strong> Congé exceptionnel</p>
+                <p><strong>Période:</strong> 28/01/2025 - 28/01/2025</p>
+                <p><strong>Durée:</strong> 1 jour</p>
+              </div>
+              <div class="card-actions">
+                <button class="btn-approve" disabled>Approuver</button>
+                <button class="btn-reject" disabled>Refuser</button>
+              </div>
+            </div>
+
+            <div class="request-card">
+              <div class="card-header">
+                <h4>Anne Moreau</h4>
+                <span class="status refused">Refusée</span>
+              </div>
+              <div class="card-details">
+                <p><strong>Type:</strong> Congés annuels</p>
+                <p><strong>Période:</strong> 20/12/2024 - 03/01/2025</p>
+                <p><strong>Durée:</strong> 10 jours</p>
+              </div>
+              <div class="card-actions">
+                <button class="btn-approve" disabled>Approuver</button>
+                <button class="btn-reject" disabled>Refuser</button>
+              </div>
+            </div>
+
+            <div class="request-card">
+              <div class="card-header">
+                <h4>Luc Petit</h4>
+                <span class="status pending">En attente</span>
+              </div>
+              <div class="card-details">
+                <p><strong>Type:</strong> Congé sans solde</p>
+                <p><strong>Période:</strong> 25/03/2025 - 29/03/2025</p>
+                <p><strong>Durée:</strong> 5 jours</p>
+              </div>
+              <div class="card-actions">
+                <button class="btn-approve">Approuver</button>
+                <button class="btn-reject">Refuser</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Contact RH</h4>
+        <ul>
+          <li>flexidays@gmail.com</li>
+          <li>05 14 82 55 61</li>
+          <li>Service RH - Ext 500</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Adresse</h4>
+        <ul>
+          <li>555 Avenue anoual</li>
+          <li>20000 casablanca</li>
+          <li>maroc</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#">Politique de congés</a></li>
+          <li><a href="#">Guide utilisateur</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 FlexiDays. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>

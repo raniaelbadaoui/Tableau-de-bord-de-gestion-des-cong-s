@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes congés - FlexiDays</title>
+  <link rel="stylesheet" href="mes_conges.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="dashboard.html" class="brand">FlexiDays</a>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mes_conges.html">Mes congés</a>
+        <a href="demande_conge.html">Demande de congé</a>
+        <a href="gestion_conge.html">Administration</a>
+      </nav>
+      <a href="demande_conge.html" class="cta">Nouvelle demande</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero fade-in">
+      <div class="container">
+        <h1>Mes congés</h1>
+        <p>Historique de vos demandes de congés</p>
+      </div>
+    </section>
+
+    <section class="requests-list slide-up">
+      <div class="container">
+        <div class="requests-grid">
+          <div class="card request-card">
+            <div class="request-header">
+              <h3>Congés annuels</h3>
+              <span class="status pending">En attente</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Du:</strong> 15/03/2025</p>
+              <p><strong>Au:</strong> 19/03/2025</p>
+              <p><strong>Durée:</strong> 5 jours</p>
+              <p><strong>Motif:</strong> Vacances familiales</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn-secondary">Modifier</button>
+              <button class="btn-danger">Annuler</button>
+            </div>
+          </div>
+
+          <div class="card request-card">
+            <div class="request-header">
+              <h3>Congés annuels</h3>
+              <span class="status approved">Approuvée</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Du:</strong> 02/02/2025</p>
+              <p><strong>Au:</strong> 09/02/2025</p>
+              <p><strong>Durée:</strong> 6 jours</p>
+              <p><strong>Motif:</strong> Vacances d'hiver</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn-secondary" disabled>Modifier</button>
+              <button class="btn-danger" disabled>Annuler</button>
+            </div>
+          </div>
+
+          <div class="card request-card">
+            <div class="request-header">
+              <h3>Congé exceptionnel</h3>
+              <span class="status approved">Approuvée</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Du:</strong> 28/01/2025</p>
+              <p><strong>Au:</strong> 28/01/2025</p>
+              <p><strong>Durée:</strong> 1 jour</p>
+              <p><strong>Motif:</strong> Déménagement</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn-secondary" disabled>Modifier</button>
+              <button class="btn-danger" disabled>Annuler</button>
+            </div>
+          </div>
+
+          <div class="card request-card">
+            <div class="request-header">
+              <h3>Congé maladie</h3>
+              <span class="status approved">Approuvée</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Du:</strong> 15/01/2025</p>
+              <p><strong>Au:</strong> 17/01/2025</p>
+              <p><strong>Durée:</strong> 3 jours</p>
+              <p><strong>Motif:</strong> Arrêt maladie</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn-secondary" disabled>Modifier</button>
+              <button class="btn-danger" disabled>Annuler</button>
+            </div>
+          </div>
+
+          <div class="card request-card">
+            <div class="request-header">
+              <h3>Congés annuels</h3>
+              <span class="status refused">Refusée</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Du:</strong> 20/12/2024</p>
+              <p><strong>Au:</strong> 03/01/2025</p>
+              <p><strong>Durée:</strong> 10 jours</p>
+              <p><strong>Motif:</strong> Vacances de Noël</p>
+              <p><strong>Raison du refus:</strong> Période de forte activité</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn-secondary">Modifier</button>
+              <button class="btn-danger" disabled>Annuler</button>
+            </div>
+          </div>
+
+          <div class="card request-card">
+            <div class="request-header">
+              <h3>Congés annuels</h3>
+              <span class="status approved">Approuvée</span>
+            </div>
+            <div class="request-details">
+              <p><strong>Du:</strong> 01/11/2024</p>
+              <p><strong>Au:</strong> 08/11/2024</p>
+              <p><strong>Durée:</strong> 6 jours</p>
+              <p><strong>Motif:</strong> Vacances de la Toussaint</p>
+            </div>
+            <div class="request-actions">
+              <button class="btn-secondary" disabled>Modifier</button>
+              <button class="btn-danger" disabled>Annuler</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pagination slide-up">
+      <div class="container">
+        <div class="pagination-nav">
+          <a href="#" class="page-link disabled">Précédent</a>
+          <a href="#" class="page-link active">1</a>
+          <a href="#" class="page-link">2</a>
+          <a href="#" class="page-link">3</a>
+          <a href="#" class="page-link">Suivant</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Contact RH</h4>
+        <ul>
+          <li>flexidays@gmail.com</li>
+          <li>05 14 82 55 61</li>
+          <li>Service RH - Ext 500</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Adresse</h4>
+        <ul>
+          <li>178 Avenue anoual</li>
+          <li>20000 casa</li>
+          <li>maroc</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#">Politique de congés</a></li>
+          <li><a href="#">Guide utilisateur</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 FlexiDays. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>
